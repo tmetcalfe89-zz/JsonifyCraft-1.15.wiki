@@ -1,0 +1,39 @@
+Blocks are objects that can be placed in the world.
+
+## Extends
+
+This description also has all of the characteristics of the description listed below:
+
+[[World Objects]]
+
+## Syntax
+
+All fields are required unless noted.
+
+```
+"type": "block"
+```
+
+* type: "block"
+    * Type must be set to "block" for the entry to describe an block.
+* material: String
+    * Provides a handful of properties common to all blocks with that material.
+    * Valid entries are given by the [[Block Material Registry]].
+* sounds: String
+    * The group of sounds played from.
+    * Valid entries are given by the [[Block Sounds Registry]].
+* mapcolor: String
+    * The color made on maps.
+    * Valid entries are given by the [[Map Color Registry]].
+* light: int
+    * The amount of light emitted.
+    * The light from this block will reach this number of blocks away.
+    * Capped between 0 and 15.
+* resistance: float
+    * The resistance this block has to an explosion.
+    * By default, this is 0.
+* hardness: float
+    * The 
+* slip: float
+    * The amount of 
+* harvester: [[Harvester]]
