@@ -2,7 +2,7 @@ World object is the root description for items and blocks.
 
 ## Extends
 
-Visit this page to see additional fields this description inherits.
+This description also has all of the characteristics of the description listed below:
 
 [[Descriptions]]
 
