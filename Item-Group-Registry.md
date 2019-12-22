@@ -6,11 +6,8 @@ This registry is used for items to register what group they belong to. This was 
 * REDSTONE
 * TRANSPORTATION
 * MISC
-* SEARCH
 * FOOD
 * TOOLS
 * COMBAT
 * BREWING
 * MATERIALS
-* HOTBAR
-* INVENTORY
