@@ -11,9 +11,7 @@ This description also has all of the characteristics of the description listed b
 All fields are required unless noted.
 
 ```
-{
-  "type": "item"
-}
+"type": "item"
 ```
 
 * type: "item"
