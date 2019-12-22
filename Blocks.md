@@ -19,7 +19,7 @@ All fields are required unless noted.
 "resistance": float,
 "hardness": float,
 "slip": float,
-"harvester": [[Harvester]]
+"harvester": Harvester
 ```
 
 * type: "block"
