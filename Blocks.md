@@ -11,7 +11,15 @@ This description also has all of the characteristics of the description listed b
 All fields are required unless noted.
 
 ```
-"type": "block"
+"type": "block",
+"material": String,
+"sounds": String,
+"mapcolor": String,
+"light": int,
+"resistance": float,
+"hardness": float,
+"slip": float,
+"harvester": [[Harvester]]
 ```
 
 * type: "block"
@@ -33,7 +41,11 @@ All fields are required unless noted.
     * The resistance this block has to an explosion.
     * By default, this is 0.
 * hardness: float
-    * The 
+    * How hard this block is to break, in seconds.
+    * Using the proper tool reduces this time.
 * slip: float
-    * The amount of 
+    * The percentage of momentum that this block allows to continue while an entity passes over it.
+    * The maximum in vanilla is blue ice at .989
+    * Capped between 0.001 and 0.999.
 * harvester: [[Harvester]]
+    * The tool that works on this block.
