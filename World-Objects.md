@@ -32,7 +32,7 @@ All fields are required unless noted.
     * The maximum number of items in a stack.
     * Capped between 1 and 64.
 
---Inherited from [[Description]]--
+--Inherited from [[Descriptions]]--
 * type: String
     * The main description will tell you what you need to set this to.
 * flags: String[]
