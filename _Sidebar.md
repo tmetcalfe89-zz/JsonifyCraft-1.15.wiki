@@ -9,3 +9,4 @@
 * [[Registries]]
   * [[Item Groups|Item Group Registry]]
   * [[Item Rarities|Item Rarity Registry]]
+  * [[Block Material|Block Material Registry]]
