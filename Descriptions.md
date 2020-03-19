@@ -12,4 +12,4 @@ All fields are required unless noted.
 * type: String
     * The main description will tell you what you need to set this to.
 * flags: String[]
-    * A list of flags specified by the main description.
+    * A list of flags that have different effects depending on the type.
