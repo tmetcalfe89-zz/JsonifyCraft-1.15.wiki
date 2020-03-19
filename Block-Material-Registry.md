@@ -1,0 +1,45 @@
+This registry is used for blocks to register what material they have. Each material has its own collection of characteristics.
+
+## Valid vanilla values
+* AIR
+* STRUCTURE_VOID
+* PORTAL
+* CARPET
+* PLANTS
+* OCEAN_PLANT
+* TALL_PLANTS
+* SEA_GRASS
+* WATER
+* BUBBLE_COLUMN
+* LAVA
+* SNOW
+* FIRE
+* MISCELLANEOUS
+* WEB
+* REDSTONE_LIGHT
+* CLAY
+* EARTH
+* ORGANIC
+* PACKED_ICE
+* SAND
+* SPONGE
+* SHULKER
+* WOOD
+* BAMBOO_SAPLING
+* BAMBOO
+* WOOL
+* TNT
+* LEAVES
+* GLASS
+* ICE
+* CACTUS
+* ROCK
+* IRON
+* SNOW_BLOCK
+* ANVIL
+* BARRIER
+* PISTON
+* CORAL
+* GOURD
+* DRAGON_EGG
+* CAKE
