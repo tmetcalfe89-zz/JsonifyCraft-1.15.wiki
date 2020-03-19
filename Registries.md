@@ -1,0 +1,1 @@
+Registries are lists of items that belong in a specific category.
