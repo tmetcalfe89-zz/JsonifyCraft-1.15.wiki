@@ -49,3 +49,12 @@ All fields are required unless noted.
     * Capped between 0.001 and 0.999.
 * harvester: [[Harvester]]
     * The tool that works on this block.
+
+## Flags
+
+The following flags can be added to the `flags` property added by [[Description]]:
+
+* ghost
+    * Removes collision between this block and entities, similar to flowers.
+* model
+    * Use this if you're using a custom model that isn't a full block. It'll resolve any x-ray issues.
