@@ -16,3 +16,10 @@ All fields are required unless noted.
 
 * type: "item"
     * Type must be set to "item" for the entry to describe an item.
+
+## Flags
+
+The following flags can be added to the `flags` property added by [[Descriptions]]:
+
+* shimmer
+    * Causes the item to shimmer, similar to an enchanted item.
