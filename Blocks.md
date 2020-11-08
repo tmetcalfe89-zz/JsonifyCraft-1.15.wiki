@@ -52,7 +52,7 @@ All fields are required unless noted.
 
 ## Flags
 
-The following flags can be added to the `flags` property added by [[Description]]:
+The following flags can be added to the `flags` property added by [[Descriptions]]:
 
 * ghost
     * Removes collision between this block and entities, similar to flowers.
